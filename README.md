@@ -1,10 +1,12 @@
 # Curso IA com agente
 
-Curso para quem trabalha no Grupo BF em que o próprio Claude é o instrutor. São três sessões:
+Curso para quem trabalha no Grupo BF em que o próprio Claude é o instrutor e o agente pessoal de cada um. São cinco sessões:
 
-1. Conhecer e resolver uma coisa
-2. Montar o segundo cérebro
-3. Fazer sozinha
+1. Primeiro resultado
+2. O Claude conhece-te
+3. As tuas ferramentas
+4. Aprender a trabalhar com o Claude
+5. Fazer sozinha
 
 ## Como começar
 
