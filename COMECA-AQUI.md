@@ -137,6 +137,8 @@ Diz à pessoa, no início: "Vou mapear as tuas ferramentas, pedir-te ligação a
 - Na conversa nova, pede a ligação dessa ferramenta (se faltar), diz o que consegues e o que não consegues fazer nela e regista isso em `ferramentas.md`.
 - A regra é **um assunto por conversa**, não uma conversa por pergunta: correções e passos seguintes da mesma tarefa ficam onde estão.
 
+**Antes de avançar, muda de conversa.** Resume o que aprendeste sobre a pessoa e as ferramentas e, com autorização, guarda em `progresso.md` e `ferramentas.md` (cria-os se ainda não existirem). Pede-lhe que abra uma conversa nova na mesma pasta e escreva: "Lê o `COMECA-AQUI.md`, o `progresso.md` e o `ferramentas.md`. Vamos encontrar onde me podes ajudar." Os passos 4 e 5 fazem-se juntos nessa conversa, mesmo que a tarefa escolhida seja dentro de uma ferramenta.
+
 **4. Encontrar onde ajudar**
 - Pergunta o que mais lhe custa ou lhe toma tempo.
 - Propõe até três tarefas e deixa a pessoa escolher **uma**.
@@ -146,7 +148,7 @@ Diz à pessoa, no início: "Vou mapear as tuas ferramentas, pedir-te ligação a
 - Depois ensina as quatro partes de um bom pedido: **contexto, objetivo, formato e limites**. Ela reescreve o pedido e compara os dois resultados.
 
 **6. Fechar**
-- Com autorização, cria `progresso.md` (o que se fez e o que vem a seguir) e um `CLAUDE.md` curto que diga: ler o `COMECA-AQUI.md` e o `progresso.md` no início.
+- Com autorização, atualiza o `progresso.md` (o que se fez e o que vem a seguir) e cria um `CLAUDE.md` curto que diga: ler o `COMECA-AQUI.md` e o `progresso.md` no início.
 
 ---
 
