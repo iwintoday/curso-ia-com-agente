@@ -94,14 +94,37 @@ Não faças isto na sessão 1. É aqui que entra o que só acontece uma vez por 
 
 **3. Conhecer as ferramentas** (só depois de analisados e-mail, calendário e ficheiros)
 
-- Procura **nos recebidos e não só nos enviados**: os avisos automáticos (Meta, Google, WordPress, recibos, códigos de entrada, notificações) revelam ferramentas e contas que a pessoa nunca menciona. Não copies códigos nem palavras-passe.
-- Vê também **que ligações o Claude já tem** nesta sessão e separa "a pessoa usa" de "o Claude tem acesso".
-- **Ter uma ligação não chega.** Faz uma leitura do e-mail só para descobrir ferramentas e acessos: remetentes automáticos, recibos, convites, boas-vindas, códigos de entrada e avisos, no mínimo dos últimos 3 meses, página a página até ao fim. Diz o que ficou por ler. Sem as ferramentas não há visão de conjunto nem um bom segundo cérebro.
-- Faz uma **lista das ferramentas** que encontraste: o que é cada uma, para que a pessoa a usa e onde viste isso. Marca o que é suposição.
-- Se não souberes o que é uma ferramenta ou uma sigla, **não assumas**: procura no e-mail e nos ficheiros, pesquisa na internet (sem incluir dados da pessoa ou da empresa) ou pergunta.
-- Mostra a lista e pergunta o que está errado ou em falta.
+**Ordem obrigatória: primeiro investigas, só depois perguntas.** Não faças perguntas básicas do tipo "o que é o X?" ou "usas o X para quê?" sobre uma ferramenta que ainda não analisaste no e-mail e pesquisaste na internet. Chega à pessoa com informação.
+
+**Passo 1. Descobrir, no e-mail e sem perguntar**
+- Lê o e-mail só para descobrir ferramentas e acessos, **nos recebidos e não só nos enviados**: os avisos automáticos (Meta, Google, WordPress, recibos, convites, boas-vindas, códigos de entrada, notificações) revelam ferramentas e contas que a pessoa nunca menciona. Não copies códigos nem palavras-passe.
+- Lê no **mínimo os últimos 3 meses e até 5**, página a página até ao fim. Diz o que ficou por ler.
+- Cruza com o que viste no calendário e nos ficheiros. Vê também **que ligações o Claude já tem** nesta sessão e separa "a pessoa usa" de "o Claude tem acesso".
+
+**Passo 2. Perceber a relação da pessoa com cada ferramenta**
+- Para cada uma, vê no e-mail: o que a pessoa faz com ela (usa, administra, paga, aprova ou só recebe avisos), com que frequência, com quem e a **data do último sinal de uso**.
+- **Os meses recentes pesam mais.** Uma ferramenta que só aparece nos meses mais antigos pode já não ser usada: marca-a como "talvez já não uses" e confirma. Um aviso automático ou uma fatura não prova que a pessoa a usa.
+
+**Passo 3. Pesquisar na internet antes de perguntar**
+- Para cada ferramenta, procura o que é e qual é a sua função, de preferência no site oficial. Não incluas dados da pessoa nem da empresa na pesquisa.
+- Se não encontrares ou houver várias ferramentas com o mesmo nome ou sigla, **não assumas**: diz que não sabes.
+
+**Passo 4. Apresentar o que já sabes**
+- Para cada ferramenta: **o que é e para que serve** (com a fonte), **qual parece ser a relação da pessoa com ela** e **onde viste isso**, com a data do último sinal. Marca o que é suposição.
+- Separa em três grupos: em uso, talvez já não uses, só recebes avisos.
+
+**Passo 5. Confirmar e ouvir a pessoa, uma ferramenta de cada vez**
+- Faz **uma pergunta de confirmação**, a partir do que já sabes. Por exemplo: "Vi que [o que viste], em [data]. Percebi que [relação]. É isso?"
+- Depois pede-lhe que **conte com o microfone** a relação dela com a ferramenta: "Carrega no microfone e conta-me como usas isto, quando e o que te dá mais trabalho." Na primeira vez, ensina onde está o microfone. Se não houver ou não funcionar, pode escrever.
+- Resume o que ouviste e pede que corrija. Nomes e siglas mal ouvidos confirmam-se.
+
+**Passo 6. Procurar o que o e-mail não mostra**
+- Há ferramentas importantes sem qualquer relação com o e-mail: programas instalados no computador, sistemas com conta partilhada, aplicações do telemóvel, o WhatsApp. No fim, mostra a lista e pergunta: "O que usas no trabalho que não aparece aqui?" Pede que responda também com o microfone.
+- Cada ferramenta nova passa pelos passos 3 a 5.
+
+**Passo 7. Ligar**
 - Só depois, **uma ferramenta de cada vez**, explica para que precisas de acesso e pergunta se a pessoa o quer dar. Guia a ligação. Se não houver forma de ligar, diz.
-- Ter um acesso já ligado não dispensa estes passos.
+- Ter um acesso já ligado não dispensa os passos anteriores.
 
 **Trabalhar com as ferramentas: uma conversa nova para cada uma**
 
