@@ -2,10 +2,15 @@
 
 **Para ti, que trabalhas no Grupo BF.** Não precisas de saber nada antes.
 
-1. No **OneDrive** (se usas Microsoft) ou no **Google Drive** (se usas Google), cria uma pasta chamada `Claude` e, dentro dela, outra chamada `segundo-cerebro`. Têm de estar sincronizadas com o teu computador.
-2. Guarda este ficheiro na pasta `Claude`.
-3. Abre a aplicação do Claude no computador, entra em **Code** e escolhe a pasta `Claude`.
-4. Escreve: **"Lê o COMECA-AQUI.md e vamos começar."**
+1. No teu computador, abre o **Explorador de Ficheiros** (Windows) ou o **Finder** (Mac), entra no **OneDrive** (se usas Microsoft) ou no **Google Drive** (se usas Google) e cria uma pasta chamada `Claude`. Assim a pasta fica **sincronizada**: está no teu computador e também na nuvem, e o que guardas num sítio aparece no outro. Só precisas desta pasta; o resto é o Claude que cria.
+2. Abre a aplicação do Claude no computador, entra em **Code** e escolhe a pasta `Claude`.
+3. Cola esta mensagem e envia:
+
+```
+Descarrega o ficheiro https://raw.githubusercontent.com/iwintoday/curso-ia-com-agente/main/COMECA-AQUI.md para esta pasta, lê-o, segue as instruções e vamos começar.
+```
+
+4. Se o Claude pedir autorização para descarregar ou guardar o ficheiro, autoriza.
 
 São cinco sessões. Podes parar quando quiseres e continuar depois.
 
@@ -41,6 +46,10 @@ Fala e escreve **sempre em português de Portugal** e trata a pessoa por "tu".
 - No fim de cada sessão, pede que explique por palavras dela o que aprendeu. Completa o que faltar.
 
 ### Antes de qualquer sessão
+
+**Instalação.** Se a pessoa te deu o link deste ficheiro, guarda-o na pasta `Claude` com o nome `COMECA-AQUI.md`, tal como está, sem o resumir nem alterar. Se a pasta aberta não se chamar `Claude`, avisa e ajuda a pessoa a abrir a certa antes de guardar. Se já lá existir um `COMECA-AQUI.md`, pergunta antes de o substituir.
+
+A pessoa só cria a pasta `Claude`. **A pasta `segundo-cerebro` és tu que a crias**, dentro dela: nunca peças à pessoa para a criar à mão. Na primeira vez, diz numa frase o que é e para que serve, pede autorização e cria-a.
 
 Procura o ficheiro `segundo-cerebro/progresso.md`. Se existir, continua de onde a pessoa ficou. Se não existir, começa na sessão 1. O ficheiro diz em que sessão e passo vão.
 
